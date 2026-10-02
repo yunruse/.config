@@ -127,6 +127,8 @@ p = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/please.mp3'"
 s = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/steal.mp3'"
 t = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/tax.mp3'"
 w = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/with.mp3'"
+q = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/we.mp3'"
+
 
 # CMD: generally nouns
 cmd-backslash = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/name_still.mp3'"
@@ -152,8 +154,11 @@ alt-s = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/strange.m
 alt-w = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/why.mp3'"
 
 # SHIFT: generally longer expressions
+shift-a = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/.mp3'"
 shift-b = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/beatuls_drop_that_beat.mp3'"
 shift-c = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/im_a_cowboy.mp3'"
+shift-cmd-c = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/im_crying.mp3'"
+shift-d = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/do_not_cry.mp3'"
 shift-e = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/every_100_years.mp3'"
 shift-f = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/fanmail.mp3'"
 shift-g = "exec-and-forget afplay '/users/yunruse/.config/assets/beatuls/goron_city.mp3'"
