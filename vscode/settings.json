@@ -65,7 +65,7 @@
     "terminal.integrated.initialHint": false,
     
     // bullshit detected! deploying config
-    "extensions.autoUpdate": "onlyEnabledExtensions",
+    "extensions.autoUpdate": "on",
     "settingsSync.ignoredExtensions": [],
     "telemetry.telemetryLevel": "off",
     
@@ -141,6 +141,7 @@
     // Misc academic
     "lammps.AutoComplete.Setting": "None",
     "r.rpath.mac": "/usr/local/bin/r",
+    "editor.unicodeHighlight.ambiguousCharacters": false,
 
     //
     // new settings hot and fresh off the GUI
