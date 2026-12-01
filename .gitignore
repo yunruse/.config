@@ -24,16 +24,12 @@ Sonarr/
 mole/
 eden/
 
-
-
 # Personal stuff and private keys
 ssh/
 gh/hosts.yml
 zsh/calendar.txt
 rclone/
 eddie/
-
-assets/beatuls
 
 # Device-specific
 bin_device/
